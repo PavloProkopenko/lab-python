@@ -1,0 +1,12 @@
+# Python Lab 5 - Prokopenko
+# Requirements for Ukrainian text processing and JSON operations
+
+# Standard library modules used:
+# - json (built-in)
+# - os (built-in)
+
+# No external packages required for this project
+# All functionality uses Python standard library
+
+# Python version: 3.13+
+# Encoding: UTF-8
